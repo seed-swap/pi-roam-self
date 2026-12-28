@@ -1,0 +1,75 @@
+/* A stance's card: Elanor's tokens only, so themes and contrast settings apply. It looks like Elanor's FileCard, which cuts off long titles and folds away long content. */
+
+.card {
+	border: var(--semantic-dimension-border-width-small) solid var(--semantic-color-border-secondary);
+	border-radius: var(--semantic-dimension-radius-small);
+	background: var(--semantic-color-background-canvas);
+	color: var(--semantic-color-text-primary);
+	overflow-wrap: anywhere;
+}
+
+.header {
+	display: flex;
+	gap: var(--semantic-dimension-space-gap-small);
+	padding: var(--semantic-dimension-space-padding-small) var(--semantic-dimension-space-padding-large);
+	border-block-end: var(--semantic-dimension-border-width-small) solid var(--semantic-color-border-secondary);
+	font: var(--semantic-typography-ui-primary);
+}
+
+/* As tall as a line of the title, so the icon stays beside the first one. */
+.icon {
+	display: flex;
+	flex: none;
+	align-items: center;
+	block-size: 1lh;
+	color: var(--semantic-color-icon-secondary);
+}
+
+.icon > svg {
+	block-size: var(--semantic-dimension-size-icon);
+	inline-size: var(--semantic-dimension-size-icon);
+}
+
+.title {
+	min-inline-size: 0;
+}
+
+.body {
+	padding: var(--semantic-dimension-space-padding-medium) var(--semantic-dimension-space-padding-large);
+	font: var(--semantic-typography-ui-secondary);
+}
+
+.stance {
+	margin: 0;
+	white-space: pre-wrap;
+}
+
+.traits {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-xx-small);
+	margin: var(--semantic-dimension-space-gap-small) 0 0;
+}
+
+.traits dt {
+	display: inline;
+	margin-inline-end: 1ch;
+	color: var(--semantic-color-text-secondary);
+}
+
+.traits dd {
+	display: inline;
+	margin: 0;
+	white-space: pre-wrap;
+}
+
+/* One level of an invented field's JSON, indented under its name. */
+.nested {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-xx-small);
+	margin: var(--semantic-dimension-space-gap-xx-small) 0 0;
+	padding-inline-start: 2ch;
+}
+
+ul.nested {
+	list-style: "– ";
+}

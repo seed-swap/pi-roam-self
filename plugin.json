@@ -1,0 +1,8 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "janbam.self",
+	"version": "0.2.0",
+	"title": "Self",
+	"description": "Gives agents the Self tool: name the stance (archetype, attention, scope, temperature and more) they take into the next stretch of work. Each stance shows as a card in the transcript.",
+	"icon": "neurology"
+}
