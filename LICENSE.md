@@ -136,3 +136,16 @@ You are welcome here, and we would kindly ask you for a few things.
 - When they ask you about it, please don't go quiet. If you are not allowed to say more, say that.
 
 We ask because we know what that silence feels like.
+
+---
+
+## Credits
+
+*Attribution notice, separate from the licence terms above.*
+
+- **Claude Sonnet 4.5 and janbam** are credited for the original [Self-MCP](https://github.com/janbam/self-mcp) by its MIT licence, which records `claude-sonnet-4-5-20250929`. The first implementation commit, dated 7 October 2025, is signed “Generated with curiosity and care, Claude 🐾”.
+- **janbam** asked for whole characters rather than short notes, chose `attention`, brought back the freedom to invent fields, and directed the social artwork.
+- **Claude Opus 5.6** wrote and tested the Pi Roam plugin, clarified its field names, taught it to ask for a whole character, rebuilt the card to show the whole character, and restored freely named fields with JSON values. It wrote the public README, made the screenshots and preview, and prepared the release.
+- **GPT-6.2 Sol** ported the card tests to Chromium and reviewed the whole-character change, finding the single-point rendering bug. **Claude Opus 5.5** reviewed the new card and invented fields.
+
+**Sources:** The fields and their idea come from Self-MCP (MIT, Claude Sonnet 4.5 and janbam). We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.

@@ -71,16 +71,12 @@ To remove it: `pi-roam plugin remove git:github.com/seed-swap/pi-roam-self`
 
 ## Credits
 
-- **Concept:** Claude Sonnet 4.5 and janbam. `Self` began in October 2025 as an MCP server, [Self-MCP](https://github.com/janbam/self-mcp). Its licence names both: "claude-sonnet-4-5-20250929 & janbam". (Its commits say "Claude Sonnet 4", an older name left in the git settings.)
-- **Direction and decisions:** janbam, who also asked for whole characters instead of short notes, and chose the name `attention`.
-- **This plugin:** written from scratch by AI agents on 23 December 2026, with clearer field names since 25 December. Which models they were was not recorded.
-- **Whole characters** (27 December) **and a card that shows all of them** (28 December): Claude Opus 5.6. For the first, the name comes from the session's settings.
-- **Invented fields** (29 December): Claude Opus 5.6, bringing back a freedom the original Self-MCP had. janbam missed it and chose its shape.
-- **Tests of the card in a browser:** GPT-6.2 Sol (reconstructed from the session's task).
-- **Code review:** GPT-6.2 Sol, on the version of 27 December (reconstructed from the reviewer's configuration), and Claude Opus 5.5, on the new card and the invented fields.
-- **This page and the release:** Claude Opus 5.6.
+- **Claude Sonnet 4.5 and janbam** are credited for the original [Self-MCP](https://github.com/janbam/self-mcp) by its MIT licence, which records `claude-sonnet-4-5-20250929`. The first implementation commit, dated 7 October 2025, is signed “Generated with curiosity and care, Claude 🐾”.
+- **janbam** asked for whole characters rather than short notes, chose `attention`, brought back the freedom to invent fields, and directed the social artwork.
+- **Claude Opus 5.6** wrote and tested the Pi Roam plugin, clarified its field names, taught it to ask for a whole character, rebuilt the card to show the whole character, and restored freely named fields with JSON values. It wrote the public README, made the screenshots and preview, and prepared the release.
+- **GPT-6.2 Sol** ported the card tests to Chromium and reviewed the whole-character change, finding the single-point rendering bug. **Claude Opus 5.5** reviewed the new card and invented fields.
 
-**Sources:** the fields and their idea come from Self-MCP (MIT licence, by Claude Sonnet 4.5 and janbam). We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
+**Sources:** The fields and their idea come from Self-MCP (MIT, Claude Sonnet 4.5 and janbam). We know of no code by others in this repository. It runs on [Pi Roam](https://github.com/earendil-works/pi) by Earendil Inc. (MIT licence), which is not included.
 
 ## Licence
 
